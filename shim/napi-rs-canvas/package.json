@@ -1,0 +1,7 @@
+{
+  "name": "@napi-rs/canvas",
+  "version": "0.1.83-noavx.1",
+  "description": "Compatibility shim: exposes the subset of the @napi-rs/canvas API used by Documenso and pdfjs-dist on top of @documenso/skia-canvas, whose prebuilt binary does not require AVX/AVX2.",
+  "main": "index.js",
+  "license": "MIT"
+}
